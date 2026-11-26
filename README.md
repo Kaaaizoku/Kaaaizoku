@@ -20,7 +20,7 @@ M.Tech student at **IIT Madras**, interested in **computational mechanics, finit
 Independent computational study based on concepts developed during my research internship.  
 Develops a **modal transient formulation**, identifies dominant modal contributions, and demonstrates stiffness-based vibration mitigation using a canonical beam model.
 
-[View Repository →](YOUR_REPOSITORY_LINK)
+[View Repository →](https://github.com/Kaaaizoku/Modal_Rattle_Analysis)
 
 ---
 
@@ -28,7 +28,7 @@ Develops a **modal transient formulation**, identifies dominant modal contributi
 
 Finite-element-based solver for **2D truss and frame structures**, including stiffness assembly, boundary conditions, global solution, and post-processing.
 
-[View Repository →](YOUR_REPOSITORY_LINK)
+[View Repository →](https://github.com/Kaaaizoku/2D-FEM-structure-solver)
 
 ---
 
@@ -36,7 +36,7 @@ Finite-element-based solver for **2D truss and frame structures**, including sti
 
 Research project investigating **PINNs for solid mechanics**, incorporating governing physical equations and boundary conditions into neural-network training.
 
-[View Repository →](YOUR_REPOSITORY_LINK)
+[View Repository →](https://github.com/Kaaaizoku/PINNs-research)
 
 ---
 
