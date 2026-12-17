@@ -8,8 +8,8 @@ M.Tech student at **IIT Madras**, interested in **computational mechanics, finit
 
 ## 🔬 Research Interests
 
-**Computational Mechanics** · **Finite Element Methods (FEM)** · **Multibody Dynamics**  
-**Physics-Informed Neural Networks (PINNs)** · **Scientific Machine Learning** · **Numerical Methods**
+**Computational Mechanics** · **Numerical Methods** . 
+**Physics-Informed Neural Networks (PINNs)** · **Scientific Machine Learning** . **Finite Element Methods (FEM)** .
 
 ---
 
